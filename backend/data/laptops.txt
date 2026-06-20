@@ -1,0 +1,17 @@
+# Laptop Support Knowledge Base
+
+## Warranty Policies
+
+All laptops come with a standard manufacturer warranty. Premium models like the ThinkPad X1 and MacBook Pro include extended warranty options. Standard warranty is 1 year for most models. ThinkPad series offers 3 years on-site warranty. Dell Inspiron and XPS series offer 1 year hardware warranty. Apple MacBook Air and MacBook Pro include 1 year limited warranty with optional AppleCare+ extension up to 3 years. Extended warranty can be purchased within 30 days of original purchase.
+
+## Battery Issues
+
+If your laptop battery is draining quickly, first check for background processes consuming power. On Windows, open Task Manager and look for high CPU usage apps. On Mac, check Activity Monitor. Update your power settings to use balanced or power saver mode. Calibrate your battery by fully charging to 100%, then discharging to 0% once a month. Lithium-ion batteries typically last 300-500 charge cycles. If battery health is below 80%, consider a replacement. Overheating can also reduce battery life. Ensure vents are clean and laptop is on a hard surface.
+
+## Hardware Troubleshooting
+
+For hardware issues, first try a power cycle: shut down, unplug, remove battery if removable, hold power button for 30 seconds, reassemble and boot. Check all cable connections. Run built-in diagnostics: Dell SupportAssist, Lenovo Diagnostics, Apple Hardware Test. Common issues include RAM failure (beeping sounds, random crashes), hard drive failure (clicking sounds, slow performance), and display issues (dead pixels, flickering). For RAM issues, try reseating the modules. For storage issues, back up immediately and replace the drive. For display issues, check if external monitor works to isolate the problem.
+
+## BIOS Updates
+
+BIOS updates can fix hardware compatibility issues and security vulnerabilities. Check your current BIOS version by pressing F2 or Del during boot, or by running msinfo32 on Windows. Visit your manufacturer's support website to download the latest BIOS update. Ensure your laptop is plugged into AC power during the update. Do not interrupt the update process. Create a backup of your data before updating. Some manufacturers provide BIOS update utilities within the operating system. Lenovo offers Lenovo Vantage, Dell has Dell Command Update. Always read the release notes before updating.

@@ -1,0 +1,17 @@
+# Phone Support Knowledge Base
+
+## Overheating Issues
+
+If your phone is overheating, stop using it immediately and move it to a cooler environment. Remove the phone case to allow heat dissipation. Close all background apps. Reduce screen brightness. Disable features like GPS, Bluetooth, and Wi-Fi when not in use. Avoid direct sunlight exposure. Do not charge the phone while using processor-intensive apps like games or video streaming. If overheating persists, check for software updates. Factory reset may resolve software-related overheating. For Galaxy S25 and S24, ensure you have the latest One UI update installed. iPhone users should update to the latest iOS version. If hardware damage is suspected, visit a service center.
+
+## Charging Issues
+
+If your phone is not charging, first check the charging cable and adapter for damage. Try a different cable and power adapter. Clean the charging port gently with a dry toothpick or compressed air. Do not use metal objects. Restart your phone. Check for debris or lint in the charging port. For wireless charging, ensure the phone is properly aligned on the charging pad. Remove thick cases when wireless charging. If your phone charges slowly, enable fast charging in settings. Galaxy phones support 45W fast charging with compatible adapters. iPhone 16 supports 30W fast charging. Avoid using the phone while charging. If charging port is damaged, professional repair is needed.
+
+## Screen Problems
+
+For screen issues like cracks, dead pixels, or touch unresponsiveness, first check if there is a screen protector causing problems. Remove it and test. Restart the phone. Check for display settings that may affect screen behavior. For dead pixels, run a pixel fix video or app. For unresponsive touch, ensure screen is clean and dry. Calibrate touch screen in settings if available. Ghost touch issues may be caused by a faulty digitizer. Screen replacement is recommended for physical damage. Galaxy S25 uses Dynamic AMOLED 2X display. iPhone 16 uses Super Retina XDR display. Both are high-quality displays that require professional repair if damaged.
+
+## Warranty Policies
+
+Smartphones typically come with 1 year manufacturer warranty. Galaxy S25 and S24 include 2 years manufacturer warranty in most regions. iPhone 16 and 15 include 1 year limited warranty. Google Pixel 9 comes with 2 years warranty. Warranty covers manufacturing defects but not accidental damage, water damage, or physical abuse. Screen replacement is not covered under standard warranty unless it's a manufacturing defect. Extended warranty plans like Samsung Care+ and AppleCare+ cover accidental damage for an additional fee. Battery replacement is covered if battery health drops below 80% within the warranty period. Keep your purchase receipt for warranty claims.

@@ -1,0 +1,17 @@
+# Software Support Knowledge Base
+
+## Licensing
+
+Enterprise software licenses are managed through the company's licensing portal. Each license key is unique and tied to a specific user or device. Volume licensing is available for organizations with 50+ users. Licenses can be perpetual (one-time purchase) or subscription-based (monthly/yearly). To activate your license, enter the product key in the application settings or during installation. For license transfer, deactivate on the old device first. Some products require internet activation. Offline activation is available for enterprise customers. License keys are case-sensitive. Store your license keys securely in the company's license management system.
+
+## Login Problems
+
+If you cannot log in, first verify your username and password are correct. Use the "Forgot Password" option to reset your password. Check if Caps Lock is on. Clear browser cache and cookies. Try a different browser or incognito mode. Ensure your account is not locked due to multiple failed attempts. Contact your IT administrator if account is locked. Check if Single Sign-On (SSO) is configured correctly. Verify your internet connection. Some enterprise systems require VPN access. Check if the service is down by visiting the status page. If using multi-factor authentication, ensure you have access to your authentication method.
+
+## MFA Issues
+
+Multi-Factor Authentication (MFA) adds an extra layer of security. If you are not receiving MFA codes, check your authenticator app is synced correctly. For SMS-based MFA, ensure your phone has network signal. Time-based one-time passwords (TOTP) require accurate time on your device. Sync your device clock with network time. If your authenticator app is lost, use recovery codes provided during initial setup. Contact IT support to reset MFA if recovery codes are unavailable. Enterprise systems support multiple MFA methods: authenticator apps (Google Authenticator, Microsoft Authenticator), hardware tokens (YubiKey), SMS codes, and biometric authentication.
+
+## Subscription Management
+
+Subscriptions can be managed through the billing portal. View your current plan, usage statistics, and billing history. Upgrade or downgrade your plan at any time. Changes take effect on the next billing cycle. Cancel subscription before the renewal date to avoid charges. Enterprise accounts have dedicated account managers for subscription changes. Team subscriptions allow adding or removing members. Annual billing offers a discount compared to monthly billing. Inactive subscriptions are suspended after 90 days. Data is retained for 30 days after subscription expiration. Reactivation is possible within the grace period. Contact sales for custom enterprise pricing.
