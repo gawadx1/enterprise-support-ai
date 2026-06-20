@@ -9,25 +9,46 @@ import type {
   AdminStats,
 } from '../types'
 
-const api = axios.create({
-  baseURL: '/api',
-  headers: { 'Content-Type': 'application/json' },
-  timeout: 60000,
-})
+function getBaseUrl(): string {
+  if (import.meta.env.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL.replace(/\/+$/, '')
+  }
+  return '/api'
+}
 
-api.interceptors.response.use(
-  (response) => response,
-  (error) => {
-    if (error.response) {
-      const message = error.response.data?.detail || error.response.data?.error || 'An error occurred'
-      return Promise.reject(new Error(message))
-    }
-    if (error.request) {
-      return Promise.reject(new Error('Network error: Unable to reach the server'))
-    }
-    return Promise.reject(error)
-  },
-)
+function getApiClient() {
+  const baseURL = getBaseUrl()
+
+  const client = axios.create({
+    baseURL,
+    headers: { 'Content-Type': 'application/json' },
+    timeout: 60000,
+  })
+
+  client.interceptors.response.use(
+    (response) => response,
+    (error) => {
+      if (error.response) {
+        const detail = error.response.data?.detail
+        const errMsg = error.response.data?.error
+        const message = detail || errMsg || `Server error (${error.response.status})`
+        return Promise.reject(new Error(message))
+      }
+      if (error.request) {
+        return Promise.reject(
+          new Error(
+            `Unable to reach the server at ${baseURL}. Make sure the backend is running and VITE_API_URL is set correctly in production.`,
+          ),
+        )
+      }
+      return Promise.reject(error)
+    },
+  )
+
+  return client
+}
+
+const api = getApiClient()
 
 export async function sendMessage(sessionId: string, message: string): Promise<ChatResponse> {
   const { data } = await api.post<ChatResponse>('/chat', { session_id: sessionId, message })
